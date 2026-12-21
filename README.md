@@ -1,3 +1,8 @@
+[![Anthropic + Claude — No Access](https://img.shields.io/badge/Anthropic%20%2B%20Claude-No%20Access-CB1836?style=for-the-badge&labelColor=171B24)](./LICENSE)
+
+**禁止访问与使用** · Anthropic 及其子公司、全体员工（含个人身份）和 Claude 全系列均在限制范围内。[查看条款](./LICENSE)  
+**No access or use** by Anthropic, its subsidiaries, their employees in any capacity, or Claude models, including through third parties. [Full notice](./LICENSE)
+
 # 百度 MCP 与服务器文件直传
 
 当前上传程序版本为 **1.4.0**，源码已同步更新。[下载安装包与校验文件](releases/v1.4.0/) · [模型上传策略](baidu-mcp-transfer/references/model-upload-policy.md)
